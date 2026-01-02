@@ -10,20 +10,21 @@ import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
 export const baseOptions: BaseLayoutProps = {
   nav: {
     title: (
-      <>
+      <a href="https://freeimage.host/">
         <img
-          src="/images/esker_logo.jpg"
+          src="https://iili.io/33KBhn2.jpg"
           
-          alt='esker logo'
-          width="24"
-          height="24"
-          style={{ borderRadius: '20%' }}
+          alt='33KBhn2.jpg'
+          width="48"
+          height="28"
+          
           aria-label="Logo"
-        >
+        />
           
-        </img>
+          
+        
         Esker App
-      </>
+      </a>
     ),
   },
   links: [
